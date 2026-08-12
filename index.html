@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Environstar - Website doanh nghiệp">
+    <title>Environstar | Chất lượng tạo niềm tin</title>
+    <link rel="icon" href="assets/environstar-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="container nav">
+        <a href="#home" class="brand">
+            <img src="assets/environstar-logo.png" alt="Environstar">
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home" class="active">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#products">Sản phẩm</a>
+            <a href="#factory">Nhà máy</a>
+            <a href="#news">Tin tức</a>
+            <a href="#career">Tuyển dụng</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+
+        <div class="nav-right">
+            <button class="lang-btn" id="langBtn">VI <span>⌄</span></button>
+            <a class="nav-cta" href="#contact">Liên hệ ngay</a>
+            <button class="hamburger" id="hamburger" aria-label="Mở menu">☰</button>
+        </div>
+    </div>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <div class="hero-slide active">
+            <div class="hero-art">
+                <div class="sun"></div>
+                <div class="factory-shape factory-a"></div>
+                <div class="factory-shape factory-b"></div>
+                <div class="tree tree-1"></div>
+                <div class="tree tree-2"></div>
+                <div class="road"></div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="eyebrow">ENVIRONSTAR</span>
+                <h1>Chất lượng tạo niềm tin<br><span>Hợp tác tạo thành công</span></h1>
+                <p>Cam kết mang đến những sản phẩm và dịch vụ chất lượng cao, thân thiện với môi trường và hướng tới sự phát triển bền vững.</p>
+                <div class="hero-actions">
+                    <a href="#about" class="btn btn-green">Tìm hiểu thêm <b>→</b></a>
+                    <button class="video-btn" id="videoBtn"><span>▶</span> Xem video giới thiệu</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <div class="hero-art hero-art-2">
+                <div class="sun"></div>
+                <div class="tower"></div>
+                <div class="cloud c1"></div>
+                <div class="cloud c2"></div>
+                <div class="ground"></div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="eyebrow">SUSTAINABLE DEVELOPMENT</span>
+                <h1>Phát triển bền vững<br><span>Cho tương lai xanh</span></h1>
+                <p>Không ngừng cải tiến công nghệ, nâng cao hiệu quả sản xuất và xây dựng môi trường làm việc an toàn, hiện đại.</p>
+                <div class="hero-actions">
+                    <a href="#sustainability" class="btn btn-green">Khám phá <b>→</b></a>
+                </div>
+            </div>
+        </div>
+
+        <button class="hero-arrow prev" id="prevSlide">‹</button>
+        <button class="hero-arrow next" id="nextSlide">›</button>
+
+        <div class="hero-dots" id="heroDots">
+            <button class="active"></button>
+            <button></button>
+        </div>
+    </section>
+
+    <section class="stats-wrap">
+        <div class="container stats">
+            <div class="stat">
+                <div class="stat-icon">♙</div>
+                <div><strong data-count="1000">0</strong><span>Nhân sự</span></div>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">▦</div>
+                <div><strong data-count="12">0</strong><span>Năm phát triển</span></div>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">⌂</div>
+                <div><strong data-count="2">0</strong><span>Nhà máy</span></div>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">◎</div>
+                <div><strong data-count="20">0</strong><span>Quốc gia xuất khẩu</span></div>
+            </div>
+            <div class="stat">
+                <div class="stat-icon">♧</div>
+                <div><strong data-count="100">0</strong><span>Cam kết bền vững</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-text reveal">
+                <span class="section-tag">VỀ ENVIRONSTAR</span>
+                <h2>Chúng tôi là <em>Environstar</em></h2>
+                <p>Environstar hướng tới xây dựng một doanh nghiệp sản xuất hiện đại, chuyên nghiệp và phát triển bền vững.</p>
+                <p class="muted">Với đội ngũ giàu kinh nghiệm, quy trình quản lý chất lượng nghiêm ngặt và tinh thần đổi mới, chúng tôi tạo ra những sản phẩm đáp ứng yêu cầu ngày càng cao của khách hàng trong nước và quốc tế.</p>
+                <ul class="check-list">
+                    <li>Công nghệ hiện đại</li>
+                    <li>Đội ngũ chuyên nghiệp</li>
+                    <li>Quản lý chất lượng nghiêm ngặt</li>
+                    <li>Phát triển bền vững</li>
+                </ul>
+                <a href="#factory" class="text-btn">Xem thêm về chúng tôi →</a>
+            </div>
+
+            <div class="about-visual reveal">
+                <div class="factory-card">
+                    <div class="building">
+                        <div class="building-roof"></div>
+                        <div class="building-body">
+                            <img src="assets/environstar-logo.png" alt="Environstar logo">
+                            <div class="windows"></div>
+                        </div>
+                        <div class="greenery"></div>
+                    </div>
+                    <button class="play-circle" id="videoBtn2">▶</button>
+                    <div class="visual-stats">
+                        <div><b>12+</b><span>Năm kinh nghiệm</span></div>
+                        <div><b>1.000+</b><span>Nhân viên</span></div>
+                        <div><b>20+</b><span>Thị trường</span></div>
+                        <div><b>100+</b><span>Đối tác</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section products" id="products">
+        <div class="container">
+            <div class="section-head center reveal">
+                <span class="section-tag">SẢN PHẨM & DỊCH VỤ</span>
+                <h2>Giải pháp <em>toàn diện</em> cho mọi nhu cầu</h2>
+                <p>Các nhóm sản phẩm và dịch vụ được phát triển theo tiêu chuẩn chất lượng cao.</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card reveal">
+                    <div class="product-icon">♧</div>
+                    <h3>Đồng phục</h3>
+                    <p>Sản xuất đồng phục công ty, trường học, bệnh viện và nhiều nhu cầu khác.</p>
+                    <a href="#">Xem chi tiết →</a>
+                </article>
+                <article class="product-card reveal">
+                    <div class="product-icon">♙</div>
+                    <h3>Trang phục bảo hộ</h3>
+                    <p>Cung cấp trang phục bảo hộ lao động chất lượng cao, đảm bảo an toàn.</p>
+                    <a href="#">Xem chi tiết →</a>
+                </article>
+                <article class="product-card reveal">
+                    <div class="product-icon">◇</div>
+                    <h3>Thời trang</h3>
+                    <p>Sản xuất các sản phẩm thời trang xuất khẩu theo yêu cầu.</p>
+                    <a href="#">Xem chi tiết →</a>
+                </article>
+                <article class="product-card reveal">
+                    <div class="product-icon">⌁</div>
+                    <h3>Gia công xuất khẩu</h3>
+                    <p>Nhận gia công các đơn hàng may mặc theo tiêu chuẩn quốc tế.</p>
+                    <a href="#">Xem chi tiết →</a>
+                </article>
+                <article class="product-card reveal">
+                    <div class="product-icon">□</div>
+                    <h3>Dịch vụ khác</h3>
+                    <p>Cung cấp các dịch vụ hỗ trợ sản xuất và logistics chuyên nghiệp.</p>
+                    <a href="#">Xem chi tiết →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="factory-section" id="factory">
+        <div class="container factory-grid">
+            <div class="factory-photo reveal">
+                <div class="photo-label">ENVIRONSTAR FACTORY</div>
+                <div class="photo-building"></div>
+            </div>
+            <div class="factory-info reveal">
+                <span class="section-tag">NHÀ MÁY & NĂNG LỰC</span>
+                <h2>Không ngừng nâng cao <em>năng lực sản xuất</em></h2>
+                <p>Hệ thống nhà máy được tổ chức theo hướng hiện đại, an toàn và tối ưu hóa quy trình.</p>
+                <div class="capacity">
+                    <div><b>1.000+</b><span>Nhân sự</span></div>
+                    <div><b>2</b><span>Nhà máy</span></div>
+                    <div><b>20+</b><span>Thị trường</span></div>
+                </div>
+                <a href="#contact" class="btn btn-purple">Liên hệ hợp tác →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="values" id="sustainability">
+        <div class="container">
+            <div class="section-head center light reveal">
+                <span class="section-tag">GIÁ TRỊ CỐT LÕI</span>
+                <h2>Giá trị tạo nên <em>thương hiệu</em></h2>
+            </div>
+            <div class="value-grid">
+                <div class="value reveal"><div class="value-icon">♢</div><h3>Chất lượng</h3><p>Luôn đặt chất lượng sản phẩm lên hàng đầu.</p></div>
+                <div class="value reveal"><div class="value-icon">♧</div><h3>Uy tín</h3><p>Xây dựng niềm tin bằng chất lượng và dịch vụ.</p></div>
+                <div class="value reveal"><div class="value-icon">♧</div><h3>Đổi mới</h3><p>Không ngừng đổi mới để thích ứng và phát triển.</p></div>
+                <div class="value reveal"><div class="value-icon">♧</div><h3>Bền vững</h3><p>Phát triển gắn liền với bảo vệ môi trường.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section news" id="news">
+        <div class="container">
+            <div class="section-head news-head reveal">
+                <div>
+                    <span class="section-tag">TIN TỨC MỚI NHẤT</span>
+                    <h2>Cập nhật từ <em>Environstar</em></h2>
+                </div>
+                <a class="text-btn" href="#">Xem tất cả →</a>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card reveal">
+                    <div class="news-image image-one"><span>08<br><small>THÁNG 6</small></span></div>
+                    <div class="news-body"><small>08.06.2026</small><h3>Environstar mở rộng năng lực sản xuất tại Hải Phòng</h3><p>Nhà máy được đầu tư và nâng cao năng lực sản xuất...</p><a href="#">Đọc tiếp →</a></div>
+                </article>
+                <article class="news-card reveal">
+                    <div class="news-image image-two"><span>25<br><small>THÁNG 5</small></span></div>
+                    <div class="news-body"><small>25.05.2026</small><h3>Environstar tham gia hội chợ Textile Vietnam</h3><p>Giới thiệu các sản phẩm mới và kết nối với đối tác...</p><a href="#">Đọc tiếp →</a></div>
+                </article>
+                <article class="news-card reveal">
+                    <div class="news-image image-three"><span>15<br><small>THÁNG 5</small></span></div>
+                    <div class="news-body"><small>15.05.2026</small><h3>Chương trình đào tạo nâng cao kỹ năng cho nhân viên</h3><p>Chú trọng phát triển con người thông qua các chương trình đào tạo...</p><a href="#">Đọc tiếp →</a></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="career" id="career">
+        <div class="container career-inner reveal">
+            <div>
+                <span class="section-tag">CƠ HỘI NGHỀ NGHIỆP</span>
+                <h2>Gia nhập đội ngũ <em>Environstar</em></h2>
+                <p>Cùng xây dựng môi trường làm việc chuyên nghiệp và tạo ra những giá trị bền vững.</p>
+            </div>
+            <a href="#contact" class="btn btn-white">Xem vị trí tuyển dụng →</a>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-copy reveal">
+                <span class="section-tag">LIÊN HỆ</span>
+                <h2>Hãy kết nối với <em>chúng tôi</em></h2>
+                <p>Vui lòng để lại thông tin. Đội ngũ Environstar sẽ phản hồi trong thời gian sớm nhất.</p>
+                <div class="contact-list">
+                    <div><b>⌖</b><span><strong>Địa chỉ</strong><br>Lô L1.5 và 1/3L1.6, KCN Đồ Sơn, Hải Phòng</span></div>
+                    <div><b>☎</b><span><strong>Điện thoại</strong><br>(+84) 225 123 4567</span></div>
+                    <div><b>✉</b><span><strong>Email</strong><br>info@environstar.com.vn</span></div>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm">
+                <h3>Gửi yêu cầu liên hệ</h3>
+                <label>Họ và tên<input type="text" name="name" required placeholder="Nhập họ và tên"></label>
+                <label>Email<input type="email" name="email" required placeholder="you@example.com"></label>
+                <label>Số điện thoại<input type="tel" name="phone" placeholder="Nhập số điện thoại"></label>
+                <label>Nội dung<textarea name="message" required rows="5" placeholder="Bạn muốn trao đổi điều gì?"></textarea></label>
+                <button class="btn btn-green full" type="submit">Gửi thông tin →</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <img src="assets/environstar-logo.png" alt="Environstar">
+            <p>Cam kết mang đến những sản phẩm chất lượng cao, thân thiện với môi trường và hướng tới sự phát triển bền vững.</p>
+            <div class="socials"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">◎</a></div>
+        </div>
+        <div><h4>Về chúng tôi</h4><a href="#about">Giới thiệu</a><a href="#about">Tầm nhìn & Sứ mệnh</a><a href="#sustainability">Giá trị cốt lõi</a><a href="#factory">Lịch sử phát triển</a></div>
+        <div><h4>Sản phẩm</h4><a href="#products">Đồng phục</a><a href="#products">Trang phục bảo hộ</a><a href="#products">Thời trang</a><a href="#products">Gia công xuất khẩu</a></div>
+        <div><h4>Dịch vụ</h4><a href="#products">Dịch vụ sản xuất</a><a href="#factory">Dịch vụ logistics</a><a href="#products">Kiểm tra chất lượng</a><a href="#contact">Tư vấn thiết kế</a></div>
+        <div><h4>Liên hệ</h4><p class="footer-contact">⌖ Lô L1.5 và 1/3L1.6, KCN Đồ Sơn, Hải Phòng, Việt Nam</p><p class="footer-contact">☎ (+84) 225 123 4567</p><p class="footer-contact">✉ info@environstar.com.vn</p></div>
+    </div>
+    <div class="footer-bottom"><div>© 2026 Environstar. All rights reserved.</div><div><a href="#">Chính sách bảo mật</a><span>|</span><a href="#">Điều khoản sử dụng</a></div></div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Lên đầu trang">↑</button>
+
+<div class="modal" id="videoModal">
+    <div class="modal-box">
+        <button class="modal-close" id="modalClose">×</button>
+        <div class="video-player tiktok-player">
+            <iframe
+                src="https://www.tiktok.com/player/v1/7673143422454123794?description=1&music_info=1&rel=0"
+                title="Video giới thiệu Environstar trên TikTok"
+                allow="autoplay; fullscreen"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
